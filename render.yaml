@@ -1,0 +1,6 @@
+services:
+  - type: web
+    name: ls-garage-stool
+    env: static
+    staticPublishPath: .
+    pullRequestPreviewsEnabled: false
